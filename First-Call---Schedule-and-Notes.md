@@ -1,6 +1,6 @@
 # First Call - Schedule and Notes
 
-Let's do the first call to introduce into the ideas and implement a common workflow together.
+Let's do the first call to introduce into the ideas and implement a common workflow together. Please give a vote for your best matching dates: https://doodle.com/poll/hyp33f7nwryugqv2
 
 1. Intro
 - Short introduction round, where everybody can say some sentences to them self. Important: which parts* you wanna work on, if development which direction you prefer
